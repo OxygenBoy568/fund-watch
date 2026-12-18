@@ -1,0 +1,27 @@
+{
+  "name": "fund-watch",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "watch": "vite build --watch",
+    "test": "tsx --test tests/*.test.ts",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "lucide-react": "^0.545.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/node": "^22.15.0",
+    "typescript": "~5.9.3",
+    "vite": "^6.4.1",
+    "@playwright/test": "^1.56.0",
+    "tsx": "^4.20.0",
+    "prettier": "^3.6.0"
+  }
+}

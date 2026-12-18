@@ -1,0 +1,104 @@
+.waterfall {
+  overflow-anchor: none;
+}
+.fundCard {
+  padding: 18px 18px 0;
+  cursor: pointer;
+  min-width: 0;
+  transition:
+    border-color 0.15s,
+    box-shadow 0.15s;
+}
+.fundCard:hover {
+  border-color: #bbc3f1;
+  box-shadow: 0 5px 18px #384e9010;
+}
+.fundLink {
+  font-weight: 620;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.fundCard .fundLink {
+  font-size: 16px;
+}
+.sub {
+  gap: 9px;
+  margin-top: 6px;
+}
+.rank {
+  color: #4558c3;
+  background: #eff2ff;
+  padding: 0 6px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 600;
+}
+.watchBtn {
+  color: #818ca6;
+}
+.watchBtn.saved {
+  color: #e7a327;
+  background: #fff9ea;
+  border-color: #f6eac7;
+}
+.cardValues {
+  justify-content: space-between;
+  margin: 14px 0 6px;
+  align-items: flex-end;
+}
+.metric {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+.metric strong {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.cardValues > .metric:first-child strong {
+  font-size: 24px;
+  letter-spacing: -0.6px;
+  line-height: 1.16;
+}
+.cardValues > .metric:not(:first-child) {
+  text-align: right;
+}
+.cardValues > .metric:not(:first-child) strong {
+  font-size: 15px;
+}
+.chart {
+  position: relative;
+}
+.chart svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+  touch-action: pan-y;
+}
+.chart.card {
+  margin-top: 5px;
+}
+.draw {
+  font-size: 12px;
+  color: #646f87;
+  gap: 5px;
+  padding: 12px 0;
+  flex-wrap: wrap;
+}
+.draw b {
+  color: #29314a;
+  font-size: 13px;
+}
+.draw small {
+  margin-left: auto;
+  font-size: 11px;
+}
+.dates {
+  font-size: 11px;
+}
+.footer {
+  border-top: 1px solid #edf0f5;
+  padding: 10px 0;
+}

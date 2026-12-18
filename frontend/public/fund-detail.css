@@ -1,0 +1,81 @@
+.tip {
+  position: absolute;
+  top: 0;
+  background: #242d48ed;
+  color: white;
+  font-size: 12px;
+  line-height: 1.7;
+  padding: 7px 10px;
+  border-radius: 7px;
+  pointer-events: none;
+}
+dialog {
+  width: min(880px, 100% - 40px);
+  max-width: none;
+  border: none;
+  border-radius: 18px;
+  padding: 0;
+  max-height: 90dvh;
+  color: inherit;
+  box-shadow: 0 30px 80px #10225438;
+}
+dialog::backdrop {
+  background: #17213966;
+  backdrop-filter: blur(3px);
+}
+.modal {
+  padding: 28px;
+  position: relative;
+  overflow: auto;
+}
+.close {
+  position: absolute;
+  right: 20px;
+  top: 22px;
+}
+.modalTitle,
+.modal > h2 {
+  margin-right: 36px;
+  margin-bottom: 6px;
+}
+.metrics {
+  padding: 16px;
+  background: #f7f8fc;
+  border-radius: 10px;
+  margin: 18px 0;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+.notice {
+  padding: 16px;
+  background: #f5f5ff;
+  margin: 16px 0;
+  border-radius: 12px;
+}
+.notice .metrics {
+  background: none;
+  margin: 12px 0 5px;
+  padding: 0;
+}
+.legend {
+  margin: 10px 0;
+  font-size: 12px;
+  color: #285a80;
+  gap: 8px;
+}
+.legend:before,
+.legend span:before {
+  content: "";
+  display: inline-block;
+  width: 18px;
+  border-top: 2px solid currentColor;
+  vertical-align: middle;
+}
+.legend span {
+  color: #6451bc;
+}
+.legend span:before {
+  border-top-style: dashed;
+  margin: 0 6px;
+}

@@ -1,0 +1,65 @@
+.forecastGrid {
+  display: grid;
+  grid-template-columns: minmax(485px, 0.95fr) minmax(490px, 1.05fr);
+  gap: 18px;
+}
+.ranking {
+  height: clamp(510px, 100dvh - 276px, 1020px);
+}
+.ranking table {
+  table-layout: fixed;
+  font-size: 12px;
+}
+.ranking tr[tabindex] {
+  height: 64px;
+}
+.ranking th,
+.ranking td {
+  padding: 5px 6px;
+}
+.ranking th {
+  height: 42px;
+}
+.ranking th button {
+  font-size: 12px;
+}
+.ranking td:first-child,
+.ranking th:first-child {
+  width: 44px;
+  min-width: 0;
+  text-align: center;
+}
+.ranking td:nth-child(2),
+.ranking th:nth-child(2) {
+  width: 29%;
+  text-align: left;
+}
+.ranking td b,
+.ranking td small {
+  display: block;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.ranking td b {
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+.ranking td:last-child,
+.ranking th:last-child {
+  width: 17%;
+  padding-right: 12px;
+}
+.previewBox {
+  padding: 20px;
+  align-self: start;
+}
+.previewBox .metrics {
+  padding: 12px;
+}
+.previewBox .metric strong {
+  font-size: 15px;
+}
+.previewBox p {
+  font-size: 13px;
+}
